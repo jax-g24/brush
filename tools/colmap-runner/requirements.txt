@@ -1,0 +1,2 @@
+pycolmap>=0.6.0
+numpy

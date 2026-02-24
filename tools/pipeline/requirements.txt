@@ -1,0 +1,6 @@
+numpy
+plyfile
+usd-core
+pycolmap>=0.6.0
+rembg
+Pillow

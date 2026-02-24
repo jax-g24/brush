@@ -11,7 +11,7 @@ proc-macro = true
 [dependencies]
 naga_oil.workspace = true
 regex = "1.11.1"
-regex-syntax = "0.8.5"
+regex-syntax = "0.8.9"
 data-encoding = "2.6.0"
 wgpu.workspace = true
 
